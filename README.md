@@ -6,7 +6,7 @@ https://github.com/woerldonz-pixel/SonicADVDXNX
 
 This runs using the steam version of Sonic Adventure DX with betterSADX installed
 
-Make sure you have your purchased copy of Sonic Adventure DX from steam installed (not the original 2004 version)
+Make sure you have your purchased copy of Sonic Adventure DX from steam installed
 Install betterSADX (https://steamcommunity.com/sharedfiles/filedetails/?id=299808681) in its location, this is necessary for the widescreen mode, and save data locations to be setup correctly for this version
 
 Once you have installed the game on the pc
